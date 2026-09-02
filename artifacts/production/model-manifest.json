@@ -1,0 +1,23 @@
+{
+  "name": "emotion-primary",
+  "model": "poster-var",
+  "version": "1.0.0",
+  "runtime": "onnx",
+  "preprocessingVersion": "1.0.0",
+  "inputShape": [1, 3, 224, 224],
+  "outputShape": [1, 7],
+  "colorOrder": "RGB",
+  "mean": [0.485, 0.456, 0.406],
+  "std": [0.229, 0.224, 0.225],
+  "quantization": "int8_quantized",
+  "classes": [
+    "happy",
+    "sad",
+    "angry",
+    "fear",
+    "surprise",
+    "disgust",
+    "neutral"
+  ],
+  "createdAt": "2026-09-02T14:13:20Z"
+}
