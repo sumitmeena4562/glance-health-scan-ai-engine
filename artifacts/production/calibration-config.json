@@ -1,0 +1,12 @@
+{
+  "model": "poster-var",
+  "version": "1.0.0",
+  "optimalTemperature": 2.0,
+  "uncalibratedEcePct": 21.97,
+  "calibratedEcePct": 3.61,
+  "minConfidenceThreshold": 0.55,
+  "highConfidenceThreshold": 0.75,
+  "maxEntropyThreshold": 1.45,
+  "minMarginThreshold": 0.15,
+  "calibratedAt": "2026-09-02T14:50:00Z"
+}
